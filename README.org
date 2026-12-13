@@ -1,3 +1,10 @@
+I'm abandoning zine-mode and ziggy-mode for two reasons:
+- a difficult-to-reproduce memory leak in Emacs's tree-sitter integration that manifests as instant GB-scale RSS growth when editing certain `.smd` files;
+- zig and zine no-LLM policy.
+Both repositories are archived to not break Melpa recipe.
+
+-----
+
 * zine-mode.el
 
 a simple tree-sitter major mode for the Zine static site generator and Emacs >=29.
